@@ -228,7 +228,7 @@ linguaverse-ai/
 
 ## ⚙️ Getting Started
 
-Follow these steps to run LinguaVerse AI locally.
+Follow these steps to set up and run LinguaVerse AI locally.
 
 ### 1. Clone the Repository
 
@@ -250,23 +250,35 @@ npm install
 
 ### 4. Configure Environment Variables
 
-If you're running the AI backend, create a local `.env` file in the project root and configure your own API key:
+To enable AI-powered features, create a `.env` file in the project root and add your OpenRouter API key:
 
 ```env
 OPENROUTER_API_KEY=your_api_key_here
 ```
 
-**Important:** Never upload your `.env` file or expose API keys publicly.
+**Important:** Never commit your `.env` file or expose your API keys publicly.
 
-### 5. Start the Development Server
+### 5. Start the Backend Server
+
+Open a terminal and run:
+
+```bash
+npm run server
+```
+
+This starts the Express.js backend required for AI-powered features.
+
+### 6. Start the Frontend Development Server
+
+Open a second terminal in the project directory and run:
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed in your terminal to access the application.
+### 7. Open the Application
 
-> Start the backend separately using its configured start command when AI features require it.
+Open the local URL displayed in your frontend terminal (usually `http://localhost:5173`) to access LinguaVerse AI.
 
 ---
 
